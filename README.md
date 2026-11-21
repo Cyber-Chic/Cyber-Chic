@@ -17,7 +17,7 @@
 
 ---
 
-I direct **The Moore Signal Archive LLC**, an independent creative studio and boutique press publishing literature, fine art, and open-source STEM resources. Our flagship edition, **[From Sirius to the Sun™](https://cyber-chic.github.io/cosmos/universe)**, is an interactive digital anthology pairing original haiku with a rotating 3D starfield inspired by over 4,000 citizen-science observations.
+I direct **The Moore Signal Archive LLC**, an independent creative studio and boutique press publishing literature, fine art, and open-source STEM resources. Our flagship edition, **[From Sirius to The Sun™](https://cyber-chic.github.io/cosmos/universe)**, is an interactive digital anthology pairing original haiku with a rotating 3D starfield inspired by over 4,000 citizen-science observations.
 
 This cosmic series extends onto Earth through hand-inked collectibles as part of our borderless treasure hunt. Each **[coin](https://github.com/Cyber-Chic/cosmos/blob/main/COIN_LEDGER.md)** carries a fragmented verse that guides finders back to our central registry to uncover the complete poem and explore the cosmic phenomena behind it.
 
