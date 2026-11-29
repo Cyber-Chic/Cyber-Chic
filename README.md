@@ -55,7 +55,7 @@ Profiled in a national **New York Times** campaign, my early commitment to finan
 
 ### ✦ Selected Works & Showcase
 
-| **[Winning Chess on Autopilot](https://github.io)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** | **[Space STEM Labs](https://github.com/Cyber-Chic/cosmos/blob/main/photon_engines.md)** | **[Mini-Doc • T Brand Studio](https://www.youtube.com/watch?v=3yS19NcRQt8)** |
+| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** | **[Space STEM Labs](https://github.com/Cyber-Chic/cosmos/blob/main/photon_engines.md)** | **[Mini-Doc • T Brand Studio](https://www.youtube.com/watch?v=3yS19NcRQt8)** |
 | :---: | :---: | :---: | :---: |
 | *Zero-Theory Visual Chess Trainer* | *Poetry Soundscape Anthology* | *Fun Educational Tutorials* | *New York Times Ad Campaign* |
 
