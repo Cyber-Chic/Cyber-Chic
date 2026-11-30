@@ -54,7 +54,7 @@ Profiled in a national **New York Times** campaign, my early commitment to finan
 
 ### ✦ Selected Works & Showcase
 
-| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Photon Rocket Lesson](https://github.io)** | **[Happy Cat Codable Game](https://github.io)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** |
+| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Photon Rocket Lesson](https://cyber-chic.github.io/cosmos/rocket-game)** | **[Happy Cat Codable Game](https://github.com/Cyber-Chic/happycat)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** |
 | :---: | :---: | :---: | :---: |
 | *Zero-Theory Visual Chess Trainer* | *Zero-Fuel Space Physics Game* | *Beginner HTML/CSS Coding Sandbox* | *Poetry Soundscape Anthology* |
 
