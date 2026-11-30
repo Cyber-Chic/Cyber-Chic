@@ -48,21 +48,19 @@ Profiled in a national **New York Times** campaign, my early commitment to finan
 </div>
 
 ---
-
 <details>
 <summary><b>▸ ENTER & EXPLORE THE ARCHIVE (Click to Expand)</b></summary>
 <br />
 
 ### ✦ Selected Works & Showcase
 
-| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** | **[Space STEM Labs](https://github.com/Cyber-Chic/cosmos/blob/main/photon_engines.md)** | **[Mini-Doc • T Brand Studio](https://www.youtube.com/watch?v=3yS19NcRQt8)** |
+| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Photon Rocket Lesson](https://github.io)** | **[Happy Cat Codable Game](https://github.io)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** |
 | :---: | :---: | :---: | :---: |
-| *Zero-Theory Visual Chess Trainer* | *Poetry Soundscape Anthology* | *Fun Educational Tutorials* | *New York Times Ad Campaign* |
+| *Zero-Theory Visual Chess Trainer* | *Zero-Fuel Space Physics Game* | *Beginner HTML/CSS Coding Sandbox* | *Poetry Soundscape Anthology* |
 
 <br />
 
-> **Inside the Archive:** From zero-theory visual chess and ambient soundscapes to DIY space science and the founder's profile on how early financial planning unlocked creative freedom—explore these highlights above.
-
+> **Inside the Archive:** From zero-theory visual chess and interactive space simulators to beginner HTML/CSS coding toys and ambient poetry soundscapes—explore our studio creations above.
 
 </details>
 
