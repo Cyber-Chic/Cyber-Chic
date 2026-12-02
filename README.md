@@ -1,94 +1,69 @@
-<pre align="center">
-.      *       •        .      *
-    ✦       .       •       .
-─── ● ─── ✦ ─── • ─── ✦ ─── ● ───
- L I T E R A T U R E │ A R T S │ S C I E N C E
-───────────────────────────────────
-</pre>
-
 <div align="center">
-
-## **THE MOORE SIGNAL ARCHIVE™**
-*Debuted at the Ely Center for Contemporary Art • CT Tech Week*
-
-**[ THE ARTIFACT QUEST ](https://freelittleartgalleries.art/2026/05/the-heart-of-the-project/)** │ **[ STUDIO PORTAL ](https://bio.site/mooresignal)**
-
-</div>
-
----
-
-I direct **The Moore Signal Archive LLC**, an independent creative studio and boutique press publishing literature, fine art, and open-source STEM resources. Our flagship edition, **[From Sirius to The Sun™](https://cyber-chic.github.io/cosmos/universe)**, is an interactive digital anthology pairing original haiku with a rotating 3D starfield inspired by over 4,000 citizen-science observations.
-
-This cosmic series extends onto Earth through hand-inked collectibles as part of our borderless treasure hunt. Each **[coin](https://github.com/Cyber-Chic/cosmos/blob/main/COIN_LEDGER.md)** carries a fragmented verse that guides finders back to our central registry to uncover the complete poem and explore the cosmic phenomena behind it.
-
-By seeding these coins and interdisciplinary works inside independent art spaces worldwide, we treat kindness as currency—inviting explorers to exchange a quiet act of real-world goodwill for open access to our **[rotating archive](https://bio.site/mooresignal)**.
-
----
-
-### ✦ Studio & Founder Profile
-* **Leadership** — Angela N. Moore, Director [[Hub](https://cyber-chic.github.io/themoorearchive/hub)]  
-* **Distinction** — Westfair Milli Award for Excellence in Innovation [[Press](https://lifeasahuman.com/2015/mind-spirit/inspirational/a-milli-award-for-the-million-dollar-question-beals-conjecture-the-once-in-a-million-journey-of-angela-moore/)]  
-* **Social Enterprise** — Grassroots Model & Commercial Publishing [[Books](https://www.amazon.com/stores/author/B0GHSYZ1FL/allbooks)]  
-* **Archival Imprints™** — *Sirius Editions*, inspired by 4,000+ Observations [[Data](https://www.zooniverse.org/groups/2959875?start_date=2026-08-16)]  
-* **Historical Debut** — CT Tech Week @ Ely Center [[Event](https://luma.com/q0lm15pz)]
-
-
-
-### ✦ The Mission in Practice
-
-Profiled in a national **New York Times** campaign, my early commitment to financial literacy underwrites this studio's complete artistic independence. As an inductee of **Phi Sigma Tau** (the international philosophy honor society), I built the archive to turn quiet, intentional ideas into real-world creative action. [[Studio Fellowship](https://cyber-chic.github.io/themoorearchive/fellowship.html)]
-
-> **Archival Spotlight:** This creative autonomy powers our **[two flagship space initiatives](https://cyber-chic.github.io/cosmos/exhibit)**—an upcoming satellite broadcast of our signature mixed-media work above the **[Pyramids of Giza](https://tr.ee/P8Bv63Qkk6)**, paired with bespoke archival prints scheduled for spaceflight aboard **[Blue&nbsp;Origin](https://www.clubforfuture.org/postcards)**.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Cyber-Chic/themoorearchive/refs/heads/main/img/launch1.jpg" alt="Blue Origin New Shepard Rocket Launch Trajectory" width="580" />
-  <p align="center">
-    <sup><i>IMAGE LOG: Blue Origin Flight Into Outer Space // Published via WIRED Archive</i></sup>
-  </p>
-</div>
-
----
-<details>
-<summary><b>▸ ENTER & EXPLORE THE ARCHIVE (Click to Expand)</b></summary>
-<br />
-
-### ✦ Selected Works & Showcase
-
-| **[Winning Chess on Autopilot](https://cyber-chic.github.io/autopilot-chess/)** | **[Photon Rocket Lesson](https://cyber-chic.github.io/cosmos/rocket-game)** | **[Happy Cat Codable Game](https://cyber-chic.github.io/happycat/home)** | **[Layers of the Heart](https://cyber-chic.github.io/poetry-through-play/)** |
-| :---: | :---: | :---: | :---: |
-| *Zero-Theory Visual Chess Trainer* | *Zero-Fuel Space Physics Game* | *Beginner HTML/CSS Coding Sandbox* | *Poetry Soundscape Anthology* |
-
-<br />
-
-> **Inside the Archive:** From zero-theory visual chess and interactive space simulators to beginner HTML/CSS coding toys and ambient poetry soundscapes—explore our studio creations above.
-
-</details>
-
-
-<br />
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github.com/Cyber-Chic/cosmos/raw/main/images.css/IMG_9495.jpeg" alt="Flagship Mixed-Media Artifact" width="480" />
-        <br /><br />
-        <sup><i>Archival Artifacts (Full Composition)<br />Scheduled for a satellite broadcast in orbit above the Pyramids of Giza.</i></sup>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-### ✦ SECURE INQUIRIES
-Professional exhibition bookings are managed via **The Moore Signal Archive LLC**.
-
-* **CONTACT:** themoorearchive@proton.me
-* **BUREAU:** 2389 Main St, Ste 100, Glastonbury, CT 06033
 
 ```text
-LOG: [CC BY 4.0] // Designed in tandem with Google Gemini intelligence.
+. * • . * ✦ . • . ─── ● ─── ✦ ─── • ─── ✦ ─── ● ───
+L I T E R A T U R E  │  A R T S  │  S C I E N C E
+───────────────────────────────────────────────────
 ```
 
-***
+# THE MOORE SIGNAL ARCHIVE™
+### Big Ideas & Quiet Beauty, Made Playful.
+*Creative Studio & Independent Press • Directed by Angela N. Moore*
+
+**[🌐 STUDIO HUB](https://bio.site/mooresignal)** │ **[🌌 3D COSMOS](https://cyber-chic.github.io/cosmos/universe)** │ **[📚 PRINT CATALOG](https://www.amazon.com/stores/author/B0GHSYZ1FL/allbooks)** │ **[🪙 COIN LEDGER](https://cyber-chic.github.io/cosmos/coins)**
+
+</div>
+
+---
+
+Founded by **Angela N. Moore** (Rare Book & Manuscript Library professional by day, studio director by night), **The Moore Signal Archive LLC** is an independent creative studio and boutique press dedicated to making complex ideas feel approachable.
+
+We turn intimidating subjects—like **space physics, chess, beginner coding, and personal finance**—into playful, zero-barrier browser games and pocket guides, alongside contemporary poetry, social-development comics (*Truth, 30% Off™*), and free art hidden in neighborhoods worldwide.
+
+---
+
+### ✦ Playable Labs & Open Resources
+
+| Project | Focus | Live Experience |
+| :--- | :--- | :--- |
+| **From Sirius to the Sun™** | 3D Starfield & Space Haiku *(Inspired by 4,000+ citizen-science logs)* | **[Launch 3D Cosmos →](https://cyber-chic.github.io/cosmos/universe)** |
+| **Winning Chess on Autopilot™** | Zero-Theory 6-Step Visual Chess Trainer & Desk Card | **[Launch Trainer →](https://cyber-chic.github.io/autopilot-chess/)** |
+| **Wizard Coding: Happy Cat™** | Zero-JavaScript HTML/CSS Quiz Starter Kit for Notepad | **[Get Starter Kit →](https://cyber-chic.github.io/happycat/home)** |
+| **Photon Engine Space Lab** | Zero-Fuel Light Propulsion & Newtonian Physics Simulator | **[Launch Space Lab →](https://cyber-chic.github.io/cosmos/rocket-game)** |
+| **Layers of the Heart** | Ambient Sound Loops & Archival Poetry Broadcast | **[Enter Broadcast →](https://cyber-chic.github.io/poetry-through-play/)** |
+| **Bubblegum Finance** | Plain-English Financial Literacy Resource Index | **[Explore Index →](https://cyber-chic.github.io/bubblegumfinance/)** |
+
+---
+
+### ✦ Earth & Orbit: Sidewalk Drops & Space Initiatives
+
+Guided by one rule—**Kindness is Currency**—we extend our digital archive into the physical world and low Earth orbit:
+
+* **Neighborhood Art Drops:** Seeding hand-signed books, miniature paintings, and poetry coins inside **Free Little Art Galleries** worldwide, paired with a traveling metallic Encryption Key on Geocaching. ([Read the Origin Story ↗](https://freelittleartgalleries.art/2026/05/the-heart-of-the-project/))
+* **Blue Origin Spaceflight:** Select citizen-science haiku and visual captures from *From Sirius to the Sun™* are slated for physical spaceflight aboard Blue Origin.
+* **Orbital Broadcast Over Giza:** Original mixed-media rocket artwork and archival coins manifested for satellite transmission above the Pyramids of Giza. ([View Exhibition Catalogue ↗](https://cyber-chic.github.io/cosmos/exhibit))
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Cyber-Chic/themoorearchive/refs/heads/main/img/launch1.jpg" alt="Flagship Mixed-Media Artifact manifested for orbital broadcast over Giza" width="680">
+  <br>
+  <sub><em>Archival Artifacts (Full Composition) — Manifested for orbital broadcast above the Pyramids of Giza.</em></sub>
+</div>
+
+---
+
+### ✦ Recognition & Studio Milestones
+
+* **The New York Times • T Brand Studio:** Founder profiled in a national ad campaign highlighting their path towards financial empowerment—the autonomy that underwrites this studio's open-access creative work. ([Watch Mini-Doc ↗](https://www.youtube.com/watch?v=3yS19NcRQt8))
+* **Ely Center of Contemporary Art:** Studio debut and interactive citizen-science & poetry pop-up during *CT Tech Week*. ([Event Archive ↗](https://luma.com/q0lm15pz))
+* **Westfair Milli Award for Innovation:** Founder honored for recreational mathematics research on Beal's Conjecture and the *Truth, 30% Off™* comic series. ([Read Feature ↗](https://lifeasahuman.com/2015/mind-spirit/inspirational/a-milli-award-for-the-million-dollar-question-beals-conjecture-the-once-in-a-million-journey-of-angela-moore/))
+* **Phi Sigma Tau:** Inductee of the International Philosophy Honor Society.
+
+---
+
+### ✦ Bookings, Commissions & Inquiries
+
+Media interviews, speaking engagements, and **Honor-System Space Haiku** commissions are managed through **The Moore Signal Archive LLC**.
+
+* **Email:** [themoorearchive@proton.me](mailto:themoorearchive@proton.me)
+* **Studio Bureau:** 2389 Main St, Ste 100, Glastonbury, CT 06033
+* **License:** Open-access educational templates shared under **CC BY 4.0** • Conceived by Angela N. Moore in iterative collaboration with Google Gemini.
