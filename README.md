@@ -44,7 +44,7 @@ Guided by one rule—**Kindness is Currency**—we extend our digital archive in
 * **Orbital Broadcast Over Giza:** Original mixed-media rocket artwork and archival coins manifested for satellite transmission above the Pyramids of Giza. ([View Exhibition Catalogue ↗](https://cyber-chic.github.io/cosmos/exhibit))
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Cyber-Chic/themoorearchive/refs/heads/main/img/launch1.jpg" alt="Flagship Mixed-Media Artifact manifested for orbital broadcast over Giza" width="680">
+  <img src="https://github.com/Cyber-Chic/cosmos/raw/main/images.css/IMG_9495.jpeg" alt="Flagship Mixed-Media Artifact manifested for orbital broadcast over Giza" width="680">
   <br>
   <sub><em>Archival Artifacts (Full Composition) — Manifested for orbital broadcast above the Pyramids of Giza.</em></sub>
 </div>
