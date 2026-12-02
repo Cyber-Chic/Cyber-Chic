@@ -55,7 +55,7 @@ Guided by one rule—**Kindness is Currency**—we extend our digital archive in
 ### ✦ Recognition & Studio Milestones
 
 * **The New York Times • T Brand Studio:** Founder profiled in a national ad campaign demonstrating financial empowerment—the autonomy that underwrites this studio's open-access creative work. ([Watch Mini-Doc ↗](https://www.youtube.com/watch?v=3yS19NcRQt8))
-* **Ely Center of Contemporary Art:** Studio debut and interactive citizen-science & poetry pop-up during *CT Tech Week*. ([Event Archive ↗](https://luma.com/q0lm15pz))
+* **Ely Center of Contemporary Art:** Studio debut and interactive citizen-science & poetry pop-up during *CT Tech Week*. ([Event Archive&nbsp;↗](https://luma.com/q0lm15pz))
 * **Westfair Milli Award for Innovation:** Founder honored for recreational mathematics research on Beal's Conjecture and the *Truth, 30% Off™* comic series. ([Read Feature ↗](https://lifeasahuman.com/2015/mind-spirit/inspirational/a-milli-award-for-the-million-dollar-question-beals-conjecture-the-once-in-a-million-journey-of-angela-moore/))
 * **Phi Sigma Tau:** Inductee of the International Philosophy Honor Society.
 
