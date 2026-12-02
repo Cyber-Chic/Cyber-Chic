@@ -49,6 +49,7 @@ Guided by one rule—**Kindness is Currency**—we extend our digital archive in
   <sub><em>Archival Artifacts (Full Composition) — Manifested for orbital broadcast above the Pyramids of Giza.</em></sub>
 </div>
 
+
 ---
 
 ### ✦ Recognition & Studio Milestones
@@ -59,6 +60,7 @@ Guided by one rule—**Kindness is Currency**—we extend our digital archive in
 * **Phi Sigma Tau:** Inductee of the International Philosophy Honor Society.
 
 ---
+
 
 ### ✦ Bookings, Commissions & Inquiries
 
