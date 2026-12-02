@@ -68,4 +68,4 @@ Media interviews, speaking engagements, and **Honor-System Space Haiku** commiss
 
 * **Email:** [themoorearchive@proton.me](mailto:themoorearchive@proton.me)
 * **Studio Bureau:** 2389 Main St, Ste 100, Glastonbury, CT 06033
-* **License:** Open-access educational templates shared under **CC BY 4.0** • Conceived by Angela N. Moore in iterative collaboration with Google Gemini.
+* **License:** Open-access educational templates shared under **CC BY-NC 4.0** • Conceived by Angela N. Moore in iterative collaboration with Google Gemini.
